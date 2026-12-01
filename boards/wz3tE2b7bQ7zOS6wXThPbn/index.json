@@ -1,0 +1,108 @@
+{
+ "file": "Untitled",
+ "boards": [
+  {
+   "id": "2:2",
+   "name": "01 — Fondamenti / Disco Elysium",
+   "page": "Page 1",
+   "w": 1320,
+   "h": 2090,
+   "hash": "47487d4660faf44311cb88"
+  },
+  {
+   "id": "2:3",
+   "name": "02 — Componenti / Disco Elysium",
+   "page": "Page 1",
+   "w": 1320,
+   "h": 1550,
+   "hash": "bb1e1b59dc083028ce4c1"
+  },
+  {
+   "id": "2:4",
+   "name": "03 — Dialogo / Disco Elysium",
+   "page": "Page 1",
+   "w": 1320,
+   "h": 1550,
+   "hash": "c115b3038d0c3494c10d2"
+  },
+  {
+   "id": "3:502",
+   "name": "04 — Libreria estesa / Disco Elysium",
+   "page": "Page 1",
+   "w": 1320,
+   "h": 2382,
+   "hash": "60a524dbb94abca61c43e1"
+  },
+  {
+   "id": "6:48",
+   "name": "01 — Fondamenti / Tablet 768",
+   "page": "Page 1",
+   "w": 768,
+   "h": 2782,
+   "hash": "32f1d3f674c672cd11d589"
+  },
+  {
+   "id": "6:166",
+   "name": "01 — Fondamenti / Mobile 390",
+   "page": "Page 1",
+   "w": 390,
+   "h": 3047,
+   "hash": "55ed76c365041da211f257"
+  },
+  {
+   "id": "6:284",
+   "name": "02 — Componenti / Tablet 768",
+   "page": "Page 1",
+   "w": 768,
+   "h": 2009,
+   "hash": "9d1386b2d08ef85dcfd15"
+  },
+  {
+   "id": "6:385",
+   "name": "02 — Componenti / Mobile 390",
+   "page": "Page 1",
+   "w": 390,
+   "h": 3188,
+   "hash": "dea2a9dbf24ef5d4d0013"
+  },
+  {
+   "id": "6:486",
+   "name": "03 — Dialogo / Tablet 768",
+   "page": "Page 1",
+   "w": 768,
+   "h": 1387,
+   "hash": "1ddfb8de996bea11c1b0c"
+  },
+  {
+   "id": "6:528",
+   "name": "03 — Dialogo / Mobile 390",
+   "page": "Page 1",
+   "w": 390,
+   "h": 2236,
+   "hash": "a05edfa08affabb3c0bbc"
+  },
+  {
+   "id": "6:570",
+   "name": "04 — Libreria estesa / Tablet 768",
+   "page": "Page 1",
+   "w": 768,
+   "h": 3703,
+   "hash": "bf5fb693f09dfd61c528b"
+  },
+  {
+   "id": "6:749",
+   "name": "04 — Libreria estesa / Mobile 390",
+   "page": "Page 1",
+   "w": 390,
+   "h": 5886,
+   "hash": "6837bdcea4bdd0b91c5d33"
+  }
+ ],
+ "images": [
+  "9322e8fed561736c3b870c23add59cbe0f0ed061",
+  "8e72973df84006b7e0fa6573af508aecfbc74b52",
+  "f91ec358a38ed330ae0fade4ea61878f1ac202ab",
+  "98074f2d51f31445a07ee1f412ab3a720e60840f"
+ ],
+ "at": "2026-12-01T09:59:35.800Z"
+}
