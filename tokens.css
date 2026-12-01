@@ -1,0 +1,217 @@
+/* Generated from the kit (tokens.json). Do not edit: changes come from Figma, InDesign or Illustrator. */
+:root {
+  --color-placeholder: #d9d9d9;
+  --color-action-accent: var(--color-palette-orange);
+  --color-border-default: var(--color-palette-line);
+  --color-palette-ink: #191d1d;
+  --color-palette-intellect: #9bc5cf;
+  --color-palette-line: #525c56;
+  --color-palette-motorics: #d8c67d;
+  --color-palette-muted: #b4b8a9;
+  --color-palette-orange: #ee9864;
+  --color-palette-panel: #242a29;
+  --color-palette-paper: #e8dfc9;
+  --color-palette-physique: #d98d89;
+  --color-palette-psyche: #b5a1d0;
+  --color-skill-intellect: var(--color-palette-intellect);
+  --color-skill-motorics: var(--color-palette-motorics);
+  --color-skill-physique: var(--color-palette-physique);
+  --color-skill-psyche: var(--color-palette-psyche);
+  --color-surface-base: var(--color-palette-ink);
+  --color-surface-raised: var(--color-palette-panel);
+  --color-text-primary: var(--color-palette-paper);
+  --color-text-secondary: var(--color-palette-muted);
+  --font-de-body-family: "Inter";
+  --font-de-body-weight: 400;
+  --font-de-body-size: 16px;
+  --font-de-body-line-height: 1.56;
+  --font-de-body-letter-spacing: 0px;
+  --font-de-display-family: "Barlow Condensed";
+  --font-de-display-weight: 800;
+  --font-de-display-size: 88px;
+  --font-de-display-line-height: 0.93;
+  --font-de-display-letter-spacing: 0px;
+  --font-de-heading-family: "Barlow Condensed";
+  --font-de-heading-weight: 700;
+  --font-de-heading-size: 42px;
+  --font-de-heading-line-height: 1.1;
+  --font-de-heading-letter-spacing: 0px;
+  --font-de-label-family: "IBM Plex Mono";
+  --font-de-label-weight: 500;
+  --font-de-label-size: 12px;
+  --font-de-label-line-height: 1.5;
+  --font-de-label-letter-spacing: 0px;
+  --font-de-mobile-display-family: "Barlow Condensed";
+  --font-de-mobile-display-weight: 800;
+  --font-de-mobile-display-size: 56px;
+  --font-de-mobile-display-line-height: 1;
+  --font-de-mobile-display-letter-spacing: 0px;
+  --font-de-mobile-heading-family: "Barlow Condensed";
+  --font-de-mobile-heading-weight: 700;
+  --font-de-mobile-heading-size: 32px;
+  --font-de-mobile-heading-line-height: 1.13;
+  --font-de-mobile-heading-letter-spacing: 0px;
+  --font-de-mobile-narrative-family: "Alegreya";
+  --font-de-mobile-narrative-weight: 500;
+  --font-de-mobile-narrative-size: 24px;
+  --font-de-mobile-narrative-line-height: 1.33;
+  --font-de-mobile-narrative-letter-spacing: 0px;
+  --font-de-narrative-family: "Alegreya";
+  --font-de-narrative-weight: 500;
+  --font-de-narrative-size: 28px;
+  --font-de-narrative-line-height: 1.29;
+  --font-de-narrative-letter-spacing: 0px;
+  --font-de-tablet-display-family: "Barlow Condensed";
+  --font-de-tablet-display-weight: 800;
+  --font-de-tablet-display-size: 72px;
+  --font-de-tablet-display-line-height: 1;
+  --font-de-tablet-display-letter-spacing: 0px;
+  --font-de-tablet-heading-family: "Barlow Condensed";
+  --font-de-tablet-heading-weight: 700;
+  --font-de-tablet-heading-size: 36px;
+  --font-de-tablet-heading-line-height: 1.11;
+  --font-de-tablet-heading-letter-spacing: 0px;
+}
+
+.text-de-body {
+  font-family: var(--font-de-body-family);
+  font-weight: var(--font-de-body-weight);
+  font-size: var(--font-de-body-size);
+  line-height: var(--font-de-body-line-height);
+  letter-spacing: var(--font-de-body-letter-spacing);
+  text-align: start;
+  hyphens: auto;
+  hyphenate-limit-chars: auto 2 2;
+  hyphenate-limit-lines: 3;
+  text-wrap: pretty;
+  /* language: en-GB (put lang="en-GB" in the HTML: hyphenation follows it) */
+}
+
+.text-de-display {
+  font-family: var(--font-de-display-family);
+  font-weight: var(--font-de-display-weight);
+  font-size: var(--font-de-display-size);
+  line-height: var(--font-de-display-line-height);
+  letter-spacing: var(--font-de-display-letter-spacing);
+  font-style: italic;
+  text-align: start;
+  hyphens: auto;
+  hyphenate-limit-chars: auto 2 2;
+  hyphenate-limit-lines: 3;
+  text-wrap: pretty;
+  /* language: en-GB (put lang="en-GB" in the HTML: hyphenation follows it) */
+}
+
+.text-de-heading {
+  font-family: var(--font-de-heading-family);
+  font-weight: var(--font-de-heading-weight);
+  font-size: var(--font-de-heading-size);
+  line-height: var(--font-de-heading-line-height);
+  letter-spacing: var(--font-de-heading-letter-spacing);
+  text-align: start;
+  hyphens: auto;
+  hyphenate-limit-chars: auto 2 2;
+  hyphenate-limit-lines: 3;
+  text-wrap: pretty;
+  /* language: en-GB (put lang="en-GB" in the HTML: hyphenation follows it) */
+}
+
+.text-de-label {
+  font-family: var(--font-de-label-family);
+  font-weight: var(--font-de-label-weight);
+  font-size: var(--font-de-label-size);
+  line-height: var(--font-de-label-line-height);
+  letter-spacing: var(--font-de-label-letter-spacing);
+  text-align: start;
+  hyphens: auto;
+  hyphenate-limit-chars: auto 2 2;
+  hyphenate-limit-lines: 3;
+  text-wrap: pretty;
+  /* language: en-GB (put lang="en-GB" in the HTML: hyphenation follows it) */
+}
+
+.text-de-mobile-display {
+  font-family: var(--font-de-mobile-display-family);
+  font-weight: var(--font-de-mobile-display-weight);
+  font-size: var(--font-de-mobile-display-size);
+  line-height: var(--font-de-mobile-display-line-height);
+  letter-spacing: var(--font-de-mobile-display-letter-spacing);
+  font-style: italic;
+  text-align: start;
+  hyphens: auto;
+  hyphenate-limit-chars: auto 2 2;
+  hyphenate-limit-lines: 3;
+  text-wrap: pretty;
+  /* language: en-GB (put lang="en-GB" in the HTML: hyphenation follows it) */
+}
+
+.text-de-mobile-heading {
+  font-family: var(--font-de-mobile-heading-family);
+  font-weight: var(--font-de-mobile-heading-weight);
+  font-size: var(--font-de-mobile-heading-size);
+  line-height: var(--font-de-mobile-heading-line-height);
+  letter-spacing: var(--font-de-mobile-heading-letter-spacing);
+  text-align: start;
+  hyphens: auto;
+  hyphenate-limit-chars: auto 2 2;
+  hyphenate-limit-lines: 3;
+  text-wrap: pretty;
+  /* language: en-GB (put lang="en-GB" in the HTML: hyphenation follows it) */
+}
+
+.text-de-mobile-narrative {
+  font-family: var(--font-de-mobile-narrative-family);
+  font-weight: var(--font-de-mobile-narrative-weight);
+  font-size: var(--font-de-mobile-narrative-size);
+  line-height: var(--font-de-mobile-narrative-line-height);
+  letter-spacing: var(--font-de-mobile-narrative-letter-spacing);
+  text-align: start;
+  hyphens: auto;
+  hyphenate-limit-chars: auto 2 2;
+  hyphenate-limit-lines: 3;
+  text-wrap: pretty;
+  /* language: en-GB (put lang="en-GB" in the HTML: hyphenation follows it) */
+}
+
+.text-de-narrative {
+  font-family: var(--font-de-narrative-family);
+  font-weight: var(--font-de-narrative-weight);
+  font-size: var(--font-de-narrative-size);
+  line-height: var(--font-de-narrative-line-height);
+  letter-spacing: var(--font-de-narrative-letter-spacing);
+  text-align: start;
+  hyphens: auto;
+  hyphenate-limit-chars: auto 2 2;
+  hyphenate-limit-lines: 3;
+  text-wrap: pretty;
+  /* language: en-GB (put lang="en-GB" in the HTML: hyphenation follows it) */
+}
+
+.text-de-tablet-display {
+  font-family: var(--font-de-tablet-display-family);
+  font-weight: var(--font-de-tablet-display-weight);
+  font-size: var(--font-de-tablet-display-size);
+  line-height: var(--font-de-tablet-display-line-height);
+  letter-spacing: var(--font-de-tablet-display-letter-spacing);
+  font-style: italic;
+  text-align: start;
+  hyphens: auto;
+  hyphenate-limit-chars: auto 2 2;
+  hyphenate-limit-lines: 3;
+  text-wrap: pretty;
+  /* language: en-GB (put lang="en-GB" in the HTML: hyphenation follows it) */
+}
+
+.text-de-tablet-heading {
+  font-family: var(--font-de-tablet-heading-family);
+  font-weight: var(--font-de-tablet-heading-weight);
+  font-size: var(--font-de-tablet-heading-size);
+  line-height: var(--font-de-tablet-heading-line-height);
+  letter-spacing: var(--font-de-tablet-heading-letter-spacing);
+  text-align: start;
+  hyphens: auto;
+  hyphenate-limit-chars: auto 2 2;
+  hyphenate-limit-lines: 3;
+  text-wrap: pretty;
+  /* language: en-GB (put lang="en-GB" in the HTML: hyphenation follows it) */
+}
